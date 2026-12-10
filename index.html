@@ -394,7 +394,8 @@ function studentWorkshopLinks(){
  const links=[
  {title:'Game Zone',subtitle:'More games · three levels',icon:'🎮',color:'#baded8',route:'games'},
  {title:'My English Book',subtitle:'Your interactive English book',icon:'📘',color:'#beddf9',href:'./english-quest/'},
- {title:'Christmas Adventures',subtitle:'Three festive escape rooms',icon:'🎄',color:'#f9ced3',href:'christmas-escape.html'}
+ {title:'Christmas Adventures',subtitle:'Three festive escape rooms',icon:'🎄',color:'#f9ced3',href:'christmas-escape.html'},
+ {title:'10 Christmas Games',subtitle:'Mazes · Puzzles · Crosswords · More',icon:'🍪',color:'#fce2b2',href:'christmas-games/'}
  ];
  return '<div class="en5-extra-grid">'+links.map(x=>
  (x.route?'<button type="button" class="en5-extra" data-route="'+attr(x.route)+'"':'<a class="en5-extra" href="'+attr(x.href)+'"')+
