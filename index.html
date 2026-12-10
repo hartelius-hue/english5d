@@ -380,7 +380,7 @@ const CASES=[
    '<span class="en5-subject-desc">'+e(t.subtitle)+'</span>'+
    '<span class="en5-subject-foot"><span>'+(complete?'<span class="en5-completed">✓ '+complete+' completed</span>':'7 activities · 3 levels')+'</span><b aria-hidden="true">↗</b></span></span></button>';
 }
-function studentTopicGrid(){return '<div class="en5-topic-grid">'+TOPICS.map(studentTopicCard).join('')+'</div>';}
+function studentTopicGrid(){return '<div class="en5-topic-grid">'+TOPICS.map(studentTopicCard).join('')+'<a class="en5-subject en5-sound-topic" href="tongue-twisters-proverbs/" style="--en-topic-color:#7c5c9d" aria-label="Open Tongue Twisters and Proverbs, eight interactive English listening and speaking word games"><span class="en5-subject-art"><span class="en5-sound-art" aria-hidden="true">🎙️<small>💬</small></span><span class="en5-subject-fallback" aria-hidden="true">🇬🇧</span></span><span class="en5-subject-body"><strong class="en5-subject-title">Tongue Twisters &amp; Proverbs</strong><span class="en5-subject-desc">Speak clearly · Discover sayings</span><span class="en5-subject-foot"><span>8 games · 3 levels</span><b aria-hidden="true">↗</b></span></span></a>'+ '</div>';}
 function englishDateInfo(){
  const parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Copenhagen',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
  const g=k=>Number(parts.find(p=>p.type===k).value);
@@ -431,7 +431,7 @@ function renderHome(){
  const total=Object.keys(progress).filter(k=>k.includes(':')).length;
  return '<div class="en5-home"><div class="container">'+englishHomeHero()+
  englishFeatureCards()+
- '<div class="en5-progress-strip" aria-label="English Universe at a glance"><span class="en5-progress-stat"><strong>12</strong><small>English topics</small></span>'+
+ '<div class="en5-progress-strip" aria-label="English Universe at a glance"><span class="en5-progress-stat"><strong>13</strong><small>English topics</small></span>'+
  '<span class="en5-progress-stat"><strong>3</strong><small>Levels per activity</small></span>'+
  '<span class="en5-progress-stat"><strong>'+total+'</strong><small>Activities completed</small></span>'+
  '<span class="en5-progress-note">Choose what you want to practise today.</span></div>'+
@@ -439,8 +439,8 @@ function renderHome(){
  '<p>Choose an activity and a level. Pip will explain what you are practising and help you if something is tricky.</p></div>'+
  '<button type="button" data-action="help">Ask Pip →</button></div>'+
  '<section aria-labelledby="en5-topics-heading"><div class="en5-heading-row"><div><span class="en5-overline">YOUR ENGLISH WORKSHOPS</span>'+
- '<h2 id="en5-topics-heading">What will you practise?</h2><p>Choose a topic. Every topic offers seven activities at three levels.</p></div>'+
- '<span class="en5-heading-pill">12 topics · 3 levels</span></div>'+
+ '<h2 id="en5-topics-heading">What will you practise?</h2><p>Choose a topic. Explore English topics and choose your level. The new word workshop has eight games.</p></div>'+
+ '<span class="en5-heading-pill">13 topics · 3 levels</span></div>'+
  studentTopicGrid()+'</section>'+
  '<section class="en5-extras" aria-labelledby="en5-more-heading"><div class="en5-heading-row"><div><span class="en5-overline">EXPLORE SOMETHING DIFFERENT</span>'+
  '<h2 id="en5-more-heading">More English adventures</h2><p>Choose a game, your interactive book or a Christmas escape room.</p></div></div>'+
