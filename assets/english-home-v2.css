@@ -306,3 +306,11 @@
 .en5-sound-art{position:relative;z-index:2;display:grid;place-items:center;width:158px;height:135px;border-radius:32px;background:linear-gradient(145deg,#fff1d0,#f6be98);border:6px solid #fff9eb;box-shadow:0 12px 0 #825887,0 18px 22px #1f285d7a;transform:rotate(-7deg);font-size:79px;line-height:1}
 .en5-sound-art small{position:absolute;right:-16px;top:-15px;font-size:30px;width:54px;height:49px;display:grid;place-items:center;background:#e6f4f4;border:3px solid white;border-radius:15px;box-shadow:0 6px 0 #708bb8;transform:rotate(15deg)}
 @media(max-width:600px){.en5-sound-art{width:128px;height:110px;font-size:62px}.en5-sound-art small{width:40px;height:39px;font-size:21px}}
+
+/* Storybook Hall of Fame static illustrated book card on English 5.D. */
+.en5-literature-topic{color:#173347;text-decoration:none}
+.en5-literature-topic .en5-subject-art{background:linear-gradient(132deg,#294b65,#9d6170 67%,#d89a6b)}
+.en5-literature-art{position:relative;z-index:2;display:grid;place-items:center;width:158px;height:135px;border:6px solid #fff4e0;border-left-width:14px;border-radius:20px 34px 29px 13px;background:linear-gradient(145deg,#ffe6bc,#f2b5a2);box-shadow:12px 9px 0 #314c68,0 16px 21px #1f344e77;transform:rotate(-8deg);font-size:76px;line-height:1}
+.en5-literature-art small{position:absolute;right:-18px;top:-18px;display:grid;place-items:center;width:52px;height:48px;border:3px solid white;border-radius:13px;background:#dff3ea;font-size:26px;box-shadow:0 5px 0 #83b1a3;transform:rotate(12deg)}
+.en5-literature-topic .en5-subject-fallback{font-size:17px}
+@media(max-width:600px){.en5-literature-art{width:128px;height:110px;font-size:60px}.en5-literature-art small{width:41px;height:39px;font-size:22px}}
