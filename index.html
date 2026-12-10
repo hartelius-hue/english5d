@@ -175,7 +175,7 @@
 .visual-workshop-image.theme-card .weekly-cover-medal{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(50px,7vw,98px);background:#ffe5a7;line-height:1;text-align:center;filter:none;animation:none}
 @media(max-width:620px){.friday-home-spotlight{gap:9px;padding:11px;min-height:75px;border-radius:15px}.friday-spotlight-icon{width:44px;height:44px;font-size:25px;border-radius:11px}.friday-spotlight-copy strong{font-size:18px}.friday-spotlight-copy small{font-size:11px}.friday-spotlight-date{font-size:9px;padding:6px 8px}.friday-spotlight-arrow{display:none}.visual-workshop-image.theme-card .weekly-cover-medal{font-size:62px}}
 
-</style><link rel="stylesheet" href="assets/english-home-v2.css?v=20261210danskstyle"></head><body><a class="sr-only" href="#main">Gå til indhold</a><header class="topbar"><div class="container top-inner"><a href="#home" class="brand"><span class="brand-icon" aria-hidden="true">🌍</span>ENGLISH UNIVERSE <small>5.D</small></a><button class="mobile-menu" id="menu-button" aria-label="Åbn menu" aria-expanded="false">☰</button><nav class="nav" id="nav" aria-label="Main navigation"><a href="#home" data-nav="home">🏠 Home</a><a href="#themes" data-nav="themes">📚 Topics</a><a href="#games" data-nav="games">🎮 Games</a><a href="#progress" data-nav="progress">🏅 Progress</a><button class="accent" data-action="help">❔ Help</button></nav></div></header><main id="main" tabindex="-1"></main><footer class="site-footer"><div class="container foot"><span><strong>English Universe · 5.D · 2026/27</strong> — Practise, explore and speak English.</span><span>Your progress stays in this browser. No student account is needed.</span></div></footer><button class="helper-toggle" data-action="help" aria-label="Ask Professor Pip for help">🦉 Ask Pip</button><div id="helper" hidden></div><script>/* English 5.D: original, teacher-editable content. Topic sequence follows the supplied 2026/27 year plan. */
+</style><link rel="stylesheet" href="assets/english-home-v2.css?v=20261210storybookfeatured"></head><body><a class="sr-only" href="#main">Gå til indhold</a><header class="topbar"><div class="container top-inner"><a href="#home" class="brand"><span class="brand-icon" aria-hidden="true">🌍</span>ENGLISH UNIVERSE <small>5.D</small></a><button class="mobile-menu" id="menu-button" aria-label="Åbn menu" aria-expanded="false">☰</button><nav class="nav" id="nav" aria-label="Main navigation"><a href="#home" data-nav="home">🏠 Home</a><a href="#themes" data-nav="themes">📚 Topics</a><a href="#games" data-nav="games">🎮 Games</a><a href="#progress" data-nav="progress">🏅 Progress</a><button class="accent" data-action="help">❔ Help</button></nav></div></header><main id="main" tabindex="-1"></main><footer class="site-footer"><div class="container foot"><span><strong>English Universe · 5.D · 2026/27</strong> — Practise, explore and speak English.</span><span>Your progress stays in this browser. No student account is needed.</span></div></footer><button class="helper-toggle" data-action="help" aria-label="Ask Professor Pip for help">🦉 Ask Pip</button><div id="helper" hidden></div><script>/* English 5.D: original, teacher-editable content. Topic sequence follows the supplied 2026/27 year plan. */
 const TOPICS = [
   {
     id:'grammar',month:'AUGUST',title:'Grammar Lab',subtitle:'Build better sentences',color:'#8fbe63',image:0,icon:'🧩',skills:['Grammar','Writing','Speaking'],
@@ -416,6 +416,13 @@ function englishFeatureCards(){
  '<h2>'+e(x.title)+'</h2><p>'+e(x.text)+'</p><span class="en5-feature-action">'+e(x.cta)+'</span></span>'+
  '<span class="en5-feature-icon" aria-hidden="true">'+x.icon+'</span></a>').join('')+'</section>';
 }
+function englishLiteraryHighlight(){
+ return '<a class="en5-literary-highlight" href="literary-icons/" aria-label="Open the new Storybook Hall of Fame: ten famous British and American characters and eighty English activities">'+
+ '<span class="en5-literary-highlight-icon" aria-hidden="true">📚<small>🗝️</small></span>'+
+ '<span class="en5-literary-highlight-copy"><span class="en5-literary-highlight-label">NEW ENGLISH 5.D TOPIC · 10 STORYBOOK WORLDS</span>'+
+ '<strong>Storybook Hall of Fame</strong><span>Paddington · Peter Rabbit · Winnie-the-Pooh · Matilda · Curious George and more</span></span>'+
+ '<span class="en5-literary-highlight-cta">Explore 80 activities →</span></a>';
+}
 function englishHomeHero(){
  return '<section class="en5-hero" aria-labelledby="en5-home-title">'+
  '<div class="en5-hero-copy"><span class="en5-overline">ENGLISH · 5.D</span>'+
@@ -430,6 +437,7 @@ function englishHomeHero(){
 function renderHome(){
  const total=Object.keys(progress).filter(k=>k.includes(':')).length;
  return '<div class="en5-home"><div class="container">'+englishHomeHero()+
+ englishLiteraryHighlight()+
  englishFeatureCards()+
  '<div class="en5-progress-strip" aria-label="English Universe at a glance"><span class="en5-progress-stat"><strong>14</strong><small>English topics</small></span>'+
  '<span class="en5-progress-stat"><strong>3</strong><small>Levels per activity</small></span>'+
