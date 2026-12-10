@@ -81,6 +81,61 @@
 @media(max-width:620px){.student-welcome{padding:20px 0 16px}.student-welcome h1{font-size:31px}.student-welcome p{font-size:14px}.student-welcome-symbol{width:55px;height:56px;font-size:28px;border-radius:14px}.student-topic-grid{grid-template-columns:1fr;gap:9px}.student-topic{min-height:85px;padding:10px 11px}.student-topic-icon{width:54px;height:54px;font-size:30px;border-radius:14px}.student-topic-content strong{font-size:18px}.student-topic-subtitle{font-size:12px}.student-workshops{grid-template-columns:1fr;gap:9px}.student-topic-section{padding-top:20px}.student-section-heading>p{font-size:12px}.student-resources{margin-top:23px;padding-top:23px}}
 @media(prefers-reduced-motion:reduce){.student-topic,.student-workshop{transition:none}.student-topic:hover{transform:none}}
 
+
+/* Image-led English Universe 5.D — inspired by the clear programme tiles of DR's children's sites. */
+.topbar{background:#fff;color:#203950;box-shadow:0 2px 12px #163c4a26}
+.topbar .brand{color:#20394f}
+.topbar .nav a,.topbar .nav button{color:#26475a;background:transparent;min-height:44px;font-size:14px;border-radius:12px}
+.topbar .nav a:hover,.topbar .nav button:hover,.topbar .nav .active{color:#184459;background:#e6f4f8}
+.topbar .nav .accent{background:#ffdf88;color:#244054}
+.topbar .nav a:focus-visible,.topbar .nav button:focus-visible{outline:3px solid #eead52;outline-offset:3px}
+.visual-home{background:#fff;min-height:70vh;color:#192f45;padding-bottom:65px}
+.visual-hero{position:relative;display:grid;grid-template-columns:1fr .9fr;align-items:center;min-height:268px;overflow:hidden;background:linear-gradient(180deg,#c3effd 0%,#d1f6fc 77%,#d6f0dc 78%);border-bottom:5px solid #c5e7cc;isolation:isolate}
+.visual-hero:before,.visual-hero:after{content:'';position:absolute;bottom:-80px;width:75%;height:130px;border-radius:50% 50% 0 0;z-index:-1}
+.visual-hero:before{left:-12%;background:#a9e3b7}
+.visual-hero:after{right:-13%;background:#73d28b}
+.visual-hero-copy{position:relative;z-index:3;max-width:660px;margin:0 0 0 max(24px,calc((100vw - 1200px)/2));padding:25px 12px 25px 0}
+.visual-eyebrow{display:block;color:#126985;font-weight:1000;font-size:15px;letter-spacing:.13em;margin-bottom:8px}
+.visual-hero h1{color:#163d5a;font:900 clamp(34px,4.2vw,65px)/1.07 Outfit,system-ui,sans-serif;letter-spacing:-.055em;margin:0}
+.visual-hero h1 em{color:#c93663;font-style:normal}
+.visual-hero p{color:#235e69;font-size:clamp(15px,1.5vw,19px);font-weight:750;margin:12px 0 0}
+.visual-hero-art{position:relative;display:flex;align-items:center;justify-content:center;height:268px;overflow:hidden}
+.visual-hero-picture.theme-card{position:relative;width:255px;height:255px;flex-shrink:0;border:0;background:transparent;box-shadow:none;padding:0;transform:rotate(-3deg);pointer-events:none}
+.visual-hero-picture.theme-card .sprite{width:100%;height:100%;background-color:transparent;mask-image:radial-gradient(ellipse at center,#000 63%,transparent 77%)}
+.visual-hero-picture.theme-card:hover{box-shadow:none;transform:rotate(-3deg)}
+.visual-sun{position:absolute;top:15px;right:13%;width:73px;height:73px;border-radius:50%;background:#ffe27e;box-shadow:0 0 0 13px #fff3a777}
+.visual-cloud{position:absolute;width:96px;height:21px;border-radius:99px;background:#fff;opacity:.78;top:55px}
+.visual-cloud:before,.visual-cloud:after{content:'';position:absolute;border-radius:50%;background:inherit}
+.visual-cloud:before{width:45px;height:45px;left:15px;top:-20px}
+.visual-cloud:after{width:37px;height:37px;left:48px;top:-14px}
+.visual-cloud.cloud-a{left:3%;transform:scale(.7)}
+.visual-cloud.cloud-b{right:7%;top:82px;transform:scale(.85)}
+.visual-section{padding:27px 0 12px}
+.visual-section-title{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.visual-section-title h1,.visual-section-title h2{color:#192f44;font:900 clamp(26px,3vw,34px)/1.15 Outfit,system-ui,sans-serif;margin:0;letter-spacing:-.035em}
+.visual-section-title span{font-size:13px;font-weight:800;color:#617887}
+.visual-topic-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px 16px}
+.visual-tile.theme-card{display:block;text-align:left;background:transparent;border:0;padding:0;box-shadow:none;overflow:visible;min-width:0;transition:transform .18s ease;border-radius:22px}
+.visual-tile.theme-card:hover{transform:translateY(-5px);box-shadow:none}
+.visual-tile.theme-card:focus-visible,.visual-workshop:focus-visible{outline:4px solid #eeb457;outline-offset:4px}
+.visual-tile-image.picture{width:100%;height:auto;aspect-ratio:1/1;display:block;position:relative;overflow:hidden;border-radius:22px;background-color:color-mix(in srgb,var(--tint,#ece7dc) 45%,white);box-shadow:0 7px 0 color-mix(in srgb,var(--tint,#b1b8c2) 45%,#bac3c4),0 12px 18px #20425324}
+.visual-tile-image.picture:after{display:none}
+.visual-tile-image .sprite{width:100%;height:100%;background-color:transparent}
+.visual-tile-title{display:block;color:#19354b;font:800 clamp(13px,1.35vw,17px)/1.28 Outfit,system-ui,sans-serif;margin:15px 3px 0;overflow-wrap:break-word}
+.visual-check{position:absolute;z-index:4;right:7px;top:7px;width:28px;height:28px;border:3px solid #fff;background:#229a68;color:white;border-radius:50%;font-weight:900;display:grid;place-items:center;box-shadow:0 3px 7px #26453466}
+.visual-more{margin-top:30px;border-top:2px solid #e6edf0}
+.visual-workshop-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.visual-workshop{min-width:0;display:flex;flex-direction:column;gap:12px;text-align:left;border:0;background:transparent;padding:0;color:#173b51;text-decoration:none;cursor:pointer}
+.visual-workshop-image.theme-card{width:100%;aspect-ratio:1.35/1;display:block;overflow:hidden;border:0;border-radius:19px;background-color:color-mix(in srgb,var(--tint,#eef0e9) 54%,white);box-shadow:0 6px 0 #dce7e5,0 11px 15px #213c5120}
+.visual-workshop-image .sprite{width:100%;height:100%;background-color:transparent}
+.visual-workshop:hover .visual-workshop-image{transform:translateY(-4px)}
+.visual-workshop strong{color:#19394f;font:850 clamp(13px,1.35vw,16px)/1.3 Outfit,system-ui,sans-serif;padding:0 2px}
+.visual-topics-page{padding-top:27px}
+@media(max-width:1050px){.visual-topic-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.visual-workshop-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.visual-hero-picture.theme-card{width:225px;height:225px}}
+@media(max-width:700px){.visual-hero{grid-template-columns:1fr .65fr;min-height:205px}.visual-hero-art{height:205px}.visual-hero-copy{margin-left:17px}.visual-hero h1{font-size:clamp(28px,6vw,43px)}.visual-hero p{font-size:13px}.visual-eyebrow{font-size:11px}.visual-hero-picture.theme-card{width:179px;height:179px}.visual-topic-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:17px 11px}.visual-workshop-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 10px}.visual-tile-image.picture,.visual-workshop-image.theme-card{border-radius:16px}.visual-tile-title{font-size:14px}.visual-workshop strong{font-size:13px}.mobile-menu{background:#eef4f7;color:#24455d}.visual-section-title>span{display:none}}
+@media(max-width:470px){.visual-hero{grid-template-columns:1fr .5fr;min-height:178px}.visual-hero-copy{margin-left:12px}.visual-hero h1{font-size:29px}.visual-hero-art{height:178px}.visual-hero-picture.theme-card{width:145px;height:145px;transform:translateX(-20px) rotate(-3deg)}.visual-topic-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 11px}.visual-workshop-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 11px}.visual-tile-title{font-size:15px}.visual-section{padding-top:23px}}
+@media(prefers-reduced-motion:reduce){.visual-tile,.visual-workshop-image{transition:none!important}}
+
 </style></head><body><a class="sr-only" href="#main">Gå til indhold</a><header class="topbar"><div class="container top-inner"><a href="#home" class="brand"><span class="brand-icon" aria-hidden="true">🌍</span>ENGLISH UNIVERSE <small>5.D</small></a><button class="mobile-menu" id="menu-button" aria-label="Åbn menu" aria-expanded="false">☰</button><nav class="nav" id="nav" aria-label="Main navigation"><a href="#home" data-nav="home">🏠 Home</a><a href="#themes" data-nav="themes">📚 Topics</a><a href="#games" data-nav="games">🎮 Games</a><a href="#progress" data-nav="progress">🏅 Progress</a><button class="accent" data-action="help">❔ Help</button></nav></div></header><main id="main" tabindex="-1"></main><footer class="site-footer"><div class="container foot"><span><strong>English Universe · 5.D · 2026/27</strong> — Practise, explore and speak English.</span><span>Your progress stays in this browser. No student account is needed.</span></div></footer><button class="helper-toggle" data-action="help" aria-label="Open help and tips">💬 Help</button><div id="helper" hidden></div><script>/* English 5.D: original, teacher-editable content. Topic sequence follows the supplied 2026/27 year plan. */
 const TOPICS = [
   {
@@ -278,47 +333,38 @@ const CASES=[
   function extraCard(t) {return `<button type="button" class="extra-card" data-route="lab/${t.id}/1">${gameBanner(t)}<span class="game-card-copy"><h3>${e(t.name)}</h3><p>${e(t.what)}</p><span class="game-card-link">Play this game →</span></span></button>`;}
   function chooserHtml(){return `<section class="chooser" aria-labelledby="chooser-heading"><div class="chooser-head"><span class="avatar" aria-hidden="true">🦊</span><div><h3 id="chooser-heading">Not sure where to start?</h3><p>What would you like to practise today? Choose a skill you want to improve.</p></div></div><div class="chooser-options">${[['Listening','🎧 Listening'],['Speaking','🎙️ Speaking'],['Reading','📖 Reading'],['Writing','✍️ Writing'],['Vocabulary','🧠 New words'],['Grammar','🧩 Grammar']].map(([x,y])=>`<button class="pill" data-choose="${x}">${y}</button>`).join('')}</div><div class="recommendations" id="recommendations" aria-live="polite">Pick a skill, and I will suggest a starting point.</div></section>`;}
   function studentTopicCard(t){
-    const completed=Object.keys(progress).filter(k=>k.startsWith(t.id+':')).length;
-    return '<button type="button" class="student-topic" data-route="topic/'+attr(t.id)+'" aria-label="Open topic: '+attr(t.title)+'">'+
-      '<span class="student-topic-icon" style="--topic-color:'+attr(t.color)+'" aria-hidden="true">'+e(t.icon)+'</span>'+
-      '<span class="student-topic-content"><span class="student-topic-month">'+e(t.month)+'</span>'+
-      '<strong>'+e(t.title)+'</strong><span class="student-topic-subtitle">'+e(t.subtitle)+'</span>'+
-      (completed?'<span class="student-topic-done">✓ '+completed+' completed</span>':'')+'</span>'+
-      '<span class="student-topic-arrow" aria-hidden="true">→</span></button>';
-  }
-  function studentTopicGrid(){
-    return '<div class="student-topic-grid">'+TOPICS.map(studentTopicCard).join('')+'</div>';
-  }
-  function studentWorkshopLinks(){
-    return '<div class="student-workshops">'+
-      '<a class="student-workshop" href="reading-workshop/"><span class="student-workshop-icon" aria-hidden="true">📖</span><span><strong>Reading Library</strong><small>Read and listen to books</small></span><span aria-hidden="true">→</span></a>'+
-      '<a class="student-workshop" href="monthly-library/"><span class="student-workshop-icon" aria-hidden="true">🇬🇧</span><span><strong>Monthly Bookcase</strong><small>Two English levels each month</small></span><span aria-hidden="true">→</span></a>'+
-      '<button class="student-workshop" type="button" data-route="games"><span class="student-workshop-icon" aria-hidden="true">🎮</span><span><strong>Game Zone</strong><small>Play more English games</small></span><span aria-hidden="true">→</span></button>'+
-      '<a class="student-workshop" href="./english-quest/"><span class="student-workshop-icon" aria-hidden="true">📘</span><span><strong>My English Book</strong><small>Interactive English book</small></span><span aria-hidden="true">→</span></a>'+
-      '<a class="student-workshop" href="christmas-escape.html"><span class="student-workshop-icon" aria-hidden="true">🎄</span><span><strong>Christmas Escape Rooms</strong><small>Three winter adventures</small></span><span aria-hidden="true">→</span></a></div>';
-  }
-  function renderHome(){
-    return '<div class="student-home"><div class="container">'+
-      '<section class="student-welcome" aria-labelledby="student-home-title">'+
-        '<div class="student-welcome-copy"><span class="student-kicker">ENGLISH UNIVERSE · 5.D</span>'+
-        '<h1 id="student-home-title">What will you <span>practise today?</span></h1>'+
-        '<p>Vælg et emne herunder. Vælg derefter et spil og et niveau.</p></div>'+
-        '<div class="student-welcome-symbol" aria-hidden="true">📚</div>'+
-      '</section>'+
-      '<section class="student-topic-section" id="theme-section" aria-labelledby="student-topics-title">'+
-        '<div class="student-section-heading"><div><span class="student-kicker">START HERE</span>'+
-        '<h2 id="student-topics-title">Choose a topic</h2></div>'+
-        '<p>12 topics · Choose one to get started</p></div>'+
-        studentTopicGrid()+
-      '</section>'+
-      '<section class="student-resources" aria-labelledby="student-resources-title">'+
-        '<div class="student-section-heading"><div><span class="student-kicker">MORE ENGLISH</span>'+
-        '<h2 id="student-resources-title">Or choose a workshop</h2></div>'+
-        '<p>Your reading, monthly books and games</p></div>'+
-        studentWorkshopLinks()+
-      '</section></div></div>';
-  }
-  function renderTopic(t){return `<div class="container"><div class="path"><button data-route="home">Home</button> / <button data-route="themes">Topics</button> / ${e(t.title)}</div><section class="topic-hero"><div><span class="topic-month">${e(t.month)} · 2026/27</span><h1>${e(t.title)}</h1><p>${e(t.intro)} There are seven activities to try, each with three levels.</p><div class="skills-list">${t.skills.map(s=>`<span>${e(s)}</span>`).join('')}</div></div><div class="topic-img" role="img" aria-label="3D illustration for ${attr(t.title)}" style="${sprite(t.image)}"></div></section>${t.id==="christmas"?`<div class="spotlight" style="margin:24px 0"><div><h2>🎄 Christmas around the world</h2><p>Explore Christmas traditions in Australia and the UK. Start with a reading challenge, then compare celebrations in English.</p></div><div class="audio-row"><button class="btn primary" data-route="play/christmas/reading/1">Start the Christmas challenge →</button><button class="btn" data-route="play/christmas/speaking/1">Talk about traditions</button><a class="btn primary" href="christmas-escape.html">🎄 Christmas escape rooms →</a></div></div>`:""}<div class="tip-strip">💡 <strong>Remember:</strong> Choose your level. Before each activity, you will see what you are practising. Afterwards, you will get feedback and a suggestion for next time.</div><span class="smallcaps">PLAY & LEARN</span><h2 class="panel-title">Choose an activity</h2><div class="activity-grid">${ACTIVITY_TYPES.map(a=>activityCard(t,a)).join('')}</div><div class="spotlight" style="margin-bottom:42px"><div><h2>Keep exploring</h2><p>Want another kind of challenge? Try spelling, Pictionary, Hint! or a detective case.</p></div><button class="btn" data-route="games">See all games →</button></div></div>`;}
+ const complete=Object.keys(progress).filter(k=>k.startsWith(t.id+':')).length;
+ return '<button class="theme-card visual-tile" type="button" data-route="topic/'+attr(t.id)+'" aria-label="Open '+attr(t.title)+'">'+
+ '<span class="picture visual-tile-image" style="--tint:'+attr(t.color)+'"><span class="sprite" style="'+sprite(t.image)+'" aria-hidden="true"></span>'+
+ (complete?'<span class="visual-check" aria-label="'+complete+' activities completed">✓</span>':'')+
+ '</span><strong class="visual-tile-title">'+e(t.title)+'</strong></button>';
+}
+function studentTopicGrid(){return '<div class="visual-topic-grid">'+TOPICS.map(studentTopicCard).join('')+'</div>';}
+function studentWorkshopLinks(){
+ const links=[
+ {title:'Reading Library',href:'reading-workshop/',img:5,bg:'#d7d4fa'},
+ {title:'Monthly Bookcase',href:'monthly-library/',img:0,bg:'#ffe5ac'},
+ {title:'Game Zone',route:'games',img:11,bg:'#d6f1e7'},
+ {title:'My English Book',href:'./english-quest/',img:2,bg:'#c4eaf6'},
+ {title:'Christmas Adventures',href:'christmas-escape.html',img:4,bg:'#ffd2d8'}];
+ return '<div class="visual-workshop-grid">'+links.map(x=>
+ (x.route?'<button type="button" data-route="'+attr(x.route)+'"':'<a href="'+attr(x.href)+'"')+
+ ' class="visual-workshop" aria-label="'+attr(x.title)+'"><span class="theme-card visual-workshop-image" style="--tint:'+x.bg+'"><span class="sprite" style="'+sprite(x.img)+'" aria-hidden="true"></span></span>'+
+ '<strong>'+e(x.title)+'</strong>'+(x.route?'</button>':'</a>')).join('')+'</div>';
+}
+function renderHome(){
+ return '<div class="visual-home">'+
+ '<section class="visual-hero" aria-labelledby="visual-hero-heading"><div class="visual-hero-copy">'+
+ '<span class="visual-eyebrow">HELLO, 5.D! ✦</span><h1 id="visual-hero-heading">Welcome to<br><em>English Universe!</em></h1>'+
+ '<p>Choose a picture and start playing.</p></div>'+
+ '<div class="visual-hero-art" aria-hidden="true"><div class="visual-sun"></div><div class="visual-cloud cloud-a"></div><div class="visual-cloud cloud-b"></div>'+
+ '<div class="theme-card visual-hero-picture"><div class="sprite" style="'+sprite(1)+'"></div></div></div></section>'+
+ '<div class="container"><section class="visual-section" id="theme-section" aria-labelledby="visual-topics-title">'+
+ '<div class="visual-section-title"><h2 id="visual-topics-title">Choose a topic</h2><span>Tap a picture to explore</span></div>'+studentTopicGrid()+'</section>'+
+ '<section class="visual-section visual-more" aria-labelledby="visual-more-title"><div class="visual-section-title"><h2 id="visual-more-title">More to explore</h2></div>'+studentWorkshopLinks()+'</section>'+
+ '</div></div>';
+}
+function renderTopic(t){return `<div class="container"><div class="path"><button data-route="home">Home</button> / <button data-route="themes">Topics</button> / ${e(t.title)}</div><section class="topic-hero"><div><span class="topic-month">${e(t.month)} · 2026/27</span><h1>${e(t.title)}</h1><p>${e(t.intro)} There are seven activities to try, each with three levels.</p><div class="skills-list">${t.skills.map(s=>`<span>${e(s)}</span>`).join('')}</div></div><div class="topic-img" role="img" aria-label="3D illustration for ${attr(t.title)}" style="${sprite(t.image)}"></div></section>${t.id==="christmas"?`<div class="spotlight" style="margin:24px 0"><div><h2>🎄 Christmas around the world</h2><p>Explore Christmas traditions in Australia and the UK. Start with a reading challenge, then compare celebrations in English.</p></div><div class="audio-row"><button class="btn primary" data-route="play/christmas/reading/1">Start the Christmas challenge →</button><button class="btn" data-route="play/christmas/speaking/1">Talk about traditions</button><a class="btn primary" href="christmas-escape.html">🎄 Christmas escape rooms →</a></div></div>`:""}<div class="tip-strip">💡 <strong>Remember:</strong> Choose your level. Before each activity, you will see what you are practising. Afterwards, you will get feedback and a suggestion for next time.</div><span class="smallcaps">PLAY & LEARN</span><h2 class="panel-title">Choose an activity</h2><div class="activity-grid">${ACTIVITY_TYPES.map(a=>activityCard(t,a)).join('')}</div><div class="spotlight" style="margin-bottom:42px"><div><h2>Keep exploring</h2><p>Want another kind of challenge? Try spelling, Pictionary, Hint! or a detective case.</p></div><button class="btn" data-route="games">See all games →</button></div></div>`;}
   function activityCard(t,g){const count=[1,2,3].filter(l=>progress[`${t.id}:${g.id}:${l}`]).length;return `<button class="activity-card" data-route="play/${t.id}/${g.id}/1">${gameBanner(g)}<span class="game-card-copy"><span class="mode">${e(g.mode)}</span><h3>${e(g.name)}</h3><p>${e(g.what)}</p><div class="end"><span>${count?`<span class="done">${count}/3 ✓ levels</span>`:"3 levels available"}</span><span>Go to game →</span></div></span></button>`;}
   function renderGames(){return `<section class="section"><div class="container">${heading('THE GAME ZONE','Choose a game','Play with words, stories and ideas. Some games are for one player; others are even better with a partner or group.')}<section class="xmas-feature" aria-label="Three Christmas escape rooms"><div><span class="xmas-feature-label">🎅 CHRISTMAS ADVENTURES · 5.D</span><h2>Three Christmas escape rooms</h2><p>Help Santa, board the Midnight Reindeer Express and bring back the Christmas Star. Solve 18 English missions across three stories.</p></div><a href="christmas-escape.html" class="xmas-feature-action">🎄 Start the Christmas adventures →</a></section><h3 class="panel-title">Core games · 7 activities</h3><p class="lead">These buttons begin with Everyday English. Choose a different topic for other words, texts and tasks.</p><div class="activity-grid">${ACTIVITY_TYPES.map(a=>activityCard(TOPICS[11],a)).join('')}</div><h3 class="panel-title" style="margin-top:30px">Extra games · 8 activities</h3><div class="extras-grid">${SPECIALS.map(extraCard).join('')}</div><div class="tip-strip">🎙️ Several games use your microphone. Allow microphone access only when you choose to record. Recordings stay in your browser session unless you download them.</div><div class="spotlight" style="margin-top:30px"><div><h2>Want to practise a specific topic?</h2><p>Every month has seven activities connected to the year plan.</p></div><button class="btn" data-route="themes">Explore topics →</button></div></div></section>`;}
   function renderProgress(){const rows=Object.keys(progress).sort((a,b)=>a.localeCompare(b)).map(k=>{const [id,g,l]=k.split(':'),t=topicById(id),type=GAME_LIBRARY.find(x=>x.id===g),v=progress[k];return `<tr><td>${e(t?.title||'Game Zone')}</td><td>${e(type?.name||g)}</td><td>Level ${e(l)}</td><td>${e(v.score)}/${e(v.max)}</td><td>${e(v.date)}</td></tr>`;}).join('');return `<section class="section"><div class="container">${heading('YOUR LEARNING JOURNEY','My progress','Your practice is stored only in this browser on this device. It is not sent to your teacher or to a server.')}<div class="stats" style="margin:24px 0">${statCard(savedCount(),'Completed challenges')}${statCard(Object.keys(progress).reduce((n,k)=>n+progress[k].attempts,0),'Practice sessions')}${statCard('3','Possible levels')}</div>${rows?`<div style="overflow:auto"><table class="progress-table"><thead><tr><th>Topic</th><th>Activity</th><th>Level</th><th>Best score</th><th>Date</th></tr></thead><tbody>${rows}</tbody></table></div>`:`<div class="empty-state">No games completed yet. Choose a topic and try a challenge!</div>`}<div style="margin:23px 0;display:flex;gap:10px;flex-wrap:wrap"><button class="btn primary" data-route="themes">Choose a topic</button><button class="btn light" data-action="reset-progress">Reset local progress</button></div><p class="notice">Privacy: Names entered in “Find Someone Who…” and audio recordings are not stored in localStorage. Closing the page removes unsaved recordings. Browser speech recognition, if you choose to use it, may process speech through your browser provider.</p></div></section>`;}
@@ -329,7 +375,7 @@ const CASES=[
   function stopAudio(){try{speechSynthesis.cancel();}catch{} if(timer){clearInterval(timer);timer=null;}if(recognition){try{recognition.stop();}catch{}recognition=null;}if(recording?.stream){recording.stream.getTracks().forEach(t=>t.stop());}recording=null;if(recordedUrl){URL.revokeObjectURL(recordedUrl);recordedUrl=null;}}
   function router(){stopAudio();setHelper(false);const route=decodeURIComponent(location.hash.slice(1)||'home'), parts=route.split('/'),main=$('#main');state=null;let html;
     if(parts[0]==='topic'){const t=topicById(parts[1]);html=t?renderTopic(t):renderHome();}
-    else if(parts[0]==='themes'){html='<div class="student-home student-topics-page"><div class="container"><section class="student-topic-section" aria-labelledby="student-topics-title"><div class="student-section-heading"><div><span class="student-kicker">ENGLISH UNIVERSE · 5.D</span><h1 id="student-topics-title">Choose a topic</h1></div><p>Vælg et emne, og vælg derefter spil og niveau.</p></div>'+studentTopicGrid()+'</section></div></div>';}
+    else if(parts[0]==='themes'){html='<div class="visual-home visual-topics-page"><div class="container"><section class="visual-section" aria-labelledby="student-topics-title"><div class="visual-section-title"><h1 id="student-topics-title">Choose a topic</h1></div>'+studentTopicGrid()+'</section></div></div>';}
     else if(parts[0]==='games')html=renderGames();
     else if(parts[0]==='progress')html=renderProgress();
     else if((parts[0]==='play' && topicById(parts[1]) && typeById(parts[2])) || (parts[0]==='lab' && SPECIALS.some(g=>g.id===parts[1]))) {
