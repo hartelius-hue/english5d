@@ -14,7 +14,7 @@
 
 /* Accessible full-length chapter reading — keep each chapter visually manageable. */
 .chapter-text{line-height:1.88;letter-spacing:.01em}
-.page-text{font-size:calc(clamp(1.13rem,1.8vw,1.37rem)*var(--reader-scale,1))}
+.page-text{font-size:var(--reader-font-size,clamp(1.13rem,1.8vw,1.37rem))}
 .reading-paragraph{position:relative;padding:1px 0 17px;border-bottom:1px solid #e6decb}
 .reading-paragraph+.reading-paragraph{margin-top:20px}
 .reading-paragraph:last-child{border-bottom:0}
@@ -42,3 +42,7 @@
  .reader-audio-actions .button{font-size:.78rem}
 }
 @media print{.paragraph-audio,.reading-size,.audio-help,.reader-audio-actions,.chapter-reflection{display:none!important}.page-sheet{box-shadow:none}.reading-paragraph{break-inside:avoid}}
+
+/* A clear, friendly 'long read' marker on advanced shelf books. */
+.book-item.advanced .book-cover::before{content:"📖 5 CHAPTERS";position:absolute;z-index:3;top:10px;right:9px;padding:5px 8px;border:1px solid #fff4d9;border-radius:20px;background:#ffe4a8;color:#5a4739;font:900 .66rem 'DM Sans',system-ui,sans-serif;letter-spacing:.03em}
+.book-item.advanced .level-tag{background:#e5f1e8;color:#235e53;border:1px solid #a6cbb0}
