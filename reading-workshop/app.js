@@ -10,9 +10,9 @@ const getBookState=id=>{if(!progress.books[id])progress.books[id]={seen:[],corre
 function load(){try{const p=JSON.parse(localStorage.getItem(KEY)||'{}');return {books:p.books||{},secrets:Array.isArray(p.secrets)?p.secrets:[],visited:Array.isArray(p.visited)?p.visited:[]};}catch(e){return{books:{},secrets:[],visited:[]};}}
 let progress=load(),route={view:'map'},run=null,toastTimer=null,mediaStream=null,recorder=null,recordedUrl=null,lastModalFocus=null;
 function save(){try{localStorage.setItem(KEY,JSON.stringify(progress));}catch(e){message('Your browser did not save this progress.');}}
-let voiceToken=0,voiceParts=[],voicePos=0,voicePaused=false,voiceRunning=false,voiceSelected=null,voiceRate=.90;
+let voiceToken=0,voiceParts=[],voicePos=0,voicePaused=false,voiceRunning=false,voiceWaiting=false,voiceSelected=null,voiceRate=.90;
 function audioStatus(txt){const node=document.getElementById('reading-audio-status');if(node)node.textContent=txt;}
-function stopVoice(){voiceToken++;voiceParts=[];voicePos=0;voicePaused=false;voiceRunning=false;try{window.speechSynthesis?.cancel();}catch(e){}audioStatus('⏹ Reading stopped. You can play it again.');}
+function stopVoice(){voiceToken++;voiceParts=[];voicePos=0;voicePaused=false;voiceRunning=false;voiceWaiting=false;try{window.speechSynthesis?.cancel();}catch(e){}audioStatus('⏹ Reading stopped. You can play it again.');}
 function speechChunks(text){
  const raw=String(text||'').replace(/\s+/g,' ').trim();
  const sentences=raw.match(/[^.!?]+(?:[.!?]+[”"'’]*|$)/g)||[raw];
@@ -30,20 +30,20 @@ function continueVoice(token){
  try{
  const u=new SpeechSynthesisUtterance(voiceParts[voicePos]);u.lang='en-GB';u.rate=voiceRate;u.pitch=1;u.voice=voiceSelected;
  u.onstart=()=>{if(token===voiceToken)audioStatus('🔊 Reading in English · part '+(voicePos+1)+' of '+voiceParts.length);};
- u.onend=()=>{if(token!==voiceToken)return;voicePos++;setTimeout(()=>continueVoice(token),45);};
+ u.onend=()=>{if(token!==voiceToken)return;voicePos++;setTimeout(()=>{if(token!==voiceToken)return;if(voicePaused){voiceWaiting=true;return;}continueVoice(token);},45);};
  u.onerror=ev=>{if(token!==voiceToken)return;voiceRunning=false;audioStatus('🔇 Audio stopped. Read the text with a partner or try listening again.');};
  window.speechSynthesis.speak(u);
  }catch(e){voiceRunning=false;audioStatus('🔇 This browser could not play the story. You can still read it yourself.');}
 }
 function speak(text,slow=false){
  if(!window.speechSynthesis||typeof SpeechSynthesisUtterance==='undefined'){message('Read-aloud is unavailable in this browser. You can still read with a partner.');return;}
- stopVoice();voiceParts=speechChunks(text);voicePos=0;voiceRate=slow?.72:.90;voicePaused=false;voiceRunning=true;
+ stopVoice();voiceParts=speechChunks(text);voicePos=0;voiceRate=slow?.72:.90;voicePaused=false;voiceWaiting=false;voiceRunning=true;
  const available=window.speechSynthesis.getVoices?.()||[];
  voiceSelected=available.find(v=>v.lang.toLowerCase().startsWith('en-gb'))||available.find(v=>v.lang.toLowerCase().startsWith('en'))||null;
  continueVoice(voiceToken);
 }
 function toggleVoicePause(){if(!voiceRunning){message('Start listening first.');return;}
- try{if(voicePaused){window.speechSynthesis.resume();voicePaused=false;audioStatus('▶️ Reading resumed.');continueVoice(voiceToken);}
+ try{if(voicePaused){window.speechSynthesis.resume();voicePaused=false;audioStatus('▶️ Reading resumed.');if(voiceWaiting){voiceWaiting=false;continueVoice(voiceToken);}}
  else{window.speechSynthesis.pause();voicePaused=true;audioStatus('⏸ Reading paused.');}
  }catch(e){message('Pause is not supported by this browser voice. Use Stop and Listen again.');}
 }
