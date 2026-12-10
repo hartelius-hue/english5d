@@ -299,3 +299,10 @@
  .en5-extra-title{font-size:15px}
  .en5-extra-desc{font-size:11px}
 }
+
+/* Additional word-play topic: visually distinct, same accessible card hierarchy */
+.en5-sound-topic{color:#173347;text-decoration:none}
+.en5-sound-topic .en5-subject-art{background:linear-gradient(130deg,#283f72,#8969b4 65%,#c88dbb)}
+.en5-sound-art{position:relative;z-index:2;display:grid;place-items:center;width:158px;height:135px;border-radius:32px;background:linear-gradient(145deg,#fff1d0,#f6be98);border:6px solid #fff9eb;box-shadow:0 12px 0 #825887,0 18px 22px #1f285d7a;transform:rotate(-7deg);font-size:79px;line-height:1}
+.en5-sound-art small{position:absolute;right:-16px;top:-15px;font-size:30px;width:54px;height:49px;display:grid;place-items:center;background:#e6f4f4;border:3px solid white;border-radius:15px;box-shadow:0 6px 0 #708bb8;transform:rotate(15deg)}
+@media(max-width:600px){.en5-sound-art{width:128px;height:110px;font-size:62px}.en5-sound-art small{width:40px;height:39px;font-size:21px}}
