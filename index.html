@@ -161,6 +161,20 @@
 @media(max-width:700px){.visual-home .visual-hero{grid-template-columns:1fr .64fr;min-height:194px}.visual-hero-static{gap:7px;min-height:194px;padding:7px}.visual-hero-static .hero-letter{width:64px;height:76px;border-radius:15px;font-size:55px}}
 @media(max-width:470px){.visual-home .visual-hero{grid-template-columns:1fr .57fr;min-height:168px}.visual-hero-static{gap:5px;min-height:168px;padding:4px}.visual-hero-static .hero-letter{width:44px;height:57px;border-radius:10px;font-size:40px}}
 
+
+/* Friday Challenge: compact, stable featured ticket. The twelve picture topics stay primary. */
+.friday-home-spotlight{display:flex;align-items:center;gap:15px;min-height:84px;border:2px solid #e4ce9f;border-radius:20px;margin-top:18px;padding:12px 19px;background:#fff2d6;color:#274459;text-decoration:none;box-shadow:0 5px 0 #e7dcc1;position:relative}
+.friday-home-spotlight:hover{background:#ffefd0;border-color:#c49d63}
+.friday-home-spotlight:focus-visible{outline:4px solid #efb051;outline-offset:3px}
+.friday-spotlight-icon{flex:0 0 auto;display:grid;place-items:center;width:53px;height:53px;border-radius:14px;background:#f7d387;font-size:30px}
+.friday-spotlight-copy{display:grid;gap:3px;flex:1;min-width:0}
+.friday-spotlight-copy strong{font:900 clamp(17px,2vw,22px)/1.13 Outfit,system-ui,sans-serif}
+.friday-spotlight-copy small{color:#54717c;font:700 13px/1.35 Inter,system-ui,sans-serif}
+.friday-spotlight-date{flex:0 0 auto;border-radius:30px;background:#b84c60;color:white;padding:8px 13px;font-size:11px;letter-spacing:.07em;font-weight:950}
+.friday-spotlight-arrow{font-size:25px;font-weight:1000;color:#a8515b}
+.visual-workshop-image.theme-card .weekly-cover-medal{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(50px,7vw,98px);background:#ffe5a7;line-height:1;text-align:center;filter:none;animation:none}
+@media(max-width:620px){.friday-home-spotlight{gap:9px;padding:11px;min-height:75px;border-radius:15px}.friday-spotlight-icon{width:44px;height:44px;font-size:25px;border-radius:11px}.friday-spotlight-copy strong{font-size:18px}.friday-spotlight-copy small{font-size:11px}.friday-spotlight-date{font-size:9px;padding:6px 8px}.friday-spotlight-arrow{display:none}.visual-workshop-image.theme-card .weekly-cover-medal{font-size:62px}}
+
 </style></head><body><a class="sr-only" href="#main">Gå til indhold</a><header class="topbar"><div class="container top-inner"><a href="#home" class="brand"><span class="brand-icon" aria-hidden="true">🌍</span>ENGLISH UNIVERSE <small>5.D</small></a><button class="mobile-menu" id="menu-button" aria-label="Åbn menu" aria-expanded="false">☰</button><nav class="nav" id="nav" aria-label="Main navigation"><a href="#home" data-nav="home">🏠 Home</a><a href="#themes" data-nav="themes">📚 Topics</a><a href="#games" data-nav="games">🎮 Games</a><a href="#progress" data-nav="progress">🏅 Progress</a><button class="accent" data-action="help">❔ Help</button></nav></div></header><main id="main" tabindex="-1"></main><footer class="site-footer"><div class="container foot"><span><strong>English Universe · 5.D · 2026/27</strong> — Practise, explore and speak English.</span><span>Your progress stays in this browser. No student account is needed.</span></div></footer><button class="helper-toggle" data-action="help" aria-label="Open help and tips">💬 Help</button><div id="helper" hidden></div><script>/* English 5.D: original, teacher-editable content. Topic sequence follows the supplied 2026/27 year plan. */
 const TOPICS = [
   {
@@ -371,11 +385,25 @@ function studentWorkshopLinks(){
  {title:'Monthly Bookcase',href:'monthly-library/',img:0,bg:'#ffe5ac'},
  {title:'Game Zone',route:'games',img:11,bg:'#d6f1e7'},
  {title:'My English Book',href:'./english-quest/',img:2,bg:'#c4eaf6'},
- {title:'Christmas Adventures',href:'christmas-escape.html',img:4,bg:'#ffd2d8'}];
+ {title:'Christmas Adventures',href:'christmas-escape.html',img:4,bg:'#ffd2d8'},
+ {title:'Weekly Challenge',href:'weekly-challenge/',emoji:'🏆',bg:'#ffe5ac'}];
  return '<div class="visual-workshop-grid">'+links.map(x=>
  (x.route?'<button type="button" data-route="'+attr(x.route)+'"':'<a href="'+attr(x.href)+'"')+
- ' class="visual-workshop" aria-label="'+attr(x.title)+'"><span class="theme-card visual-workshop-image" style="--tint:'+x.bg+'"><span class="sprite" style="'+sprite(x.img)+'" aria-hidden="true"></span></span>'+
+ ' class="visual-workshop" aria-label="'+attr(x.title)+'"><span class="theme-card visual-workshop-image" style="--tint:'+x.bg+'">'+(x.emoji?'<span class="weekly-cover-medal" aria-hidden="true">'+x.emoji+'</span>':'<span class="sprite" style="'+sprite(x.img)+'" aria-hidden="true"></span>')+'</span>'+
  '<strong>'+e(x.title)+'</strong>'+(x.route?'</button>':'</a>')).join('')+'</div>';
+}
+function fridayHomeSpotlight(){
+ const parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Copenhagen',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+ const g=k=>Number(parts.find(p=>p.type===k).value);
+ const d=Date.UTC(g('year'),g('month')-1,g('day'));
+ const first=Date.UTC(2026,11,11),last=Date.UTC(2027,5,25);
+ const n=d<first?0:Math.min(29,Math.floor((d-first)/604800000)+1);
+ const newToday=d>=first&&d<=last&&(d-first)%604800000===0;
+ const caption=n===0?'First challenge starts Friday 11 Dec':newToday?'A fresh challenge is here today!':d>last?'All 29 challenges are ready to explore':'Week '+n+' is ready · 5 activities';
+ const badgeText=newToday?'NEW TODAY':n===0?'STARTS TOMORROW':d>last?'29 WEEKS':'WEEK '+n;
+ return '<a class="friday-home-spotlight" href="weekly-challenge/" aria-label="Open Weekly Challenge, a new English challenge every Friday">'+
+ '<span class="friday-spotlight-icon" aria-hidden="true">🏆</span><span class="friday-spotlight-copy"><strong>Weekly Challenge</strong>'+
+ '<small>'+caption+'</small></span><span class="friday-spotlight-date">'+badgeText+'</span><span class="friday-spotlight-arrow" aria-hidden="true">→</span></a>';
 }
 function renderHome(){
  return '<div class="visual-home">'+
@@ -383,7 +411,7 @@ function renderHome(){
  '<span class="visual-eyebrow">HELLO, 5.D! ✦</span><h1 id="visual-hero-heading">Welcome to<br><em>English Universe!</em></h1>'+
  '<p>Choose a picture and start playing.</p></div>'+
  '<div class="visual-hero-static" aria-hidden="true"><span class="hero-letter hero-letter-a">A</span><span class="hero-letter hero-letter-b">B</span><span class="hero-letter hero-letter-c">C</span></div></section>'+
- '<div class="container"><section class="visual-section" id="theme-section" aria-labelledby="visual-topics-title">'+
+ '<div class="container">'+fridayHomeSpotlight()+'<section class="visual-section" id="theme-section" aria-labelledby="visual-topics-title">'+
  '<div class="visual-section-title"><h2 id="visual-topics-title">Choose a topic</h2><span>Tap a picture to explore</span></div>'+studentTopicGrid()+'</section>'+
  '<section class="visual-section visual-more" aria-labelledby="visual-more-title"><div class="visual-section-title"><h2 id="visual-more-title">More to explore</h2></div>'+studentWorkshopLinks()+'</section>'+
  '</div></div>';
