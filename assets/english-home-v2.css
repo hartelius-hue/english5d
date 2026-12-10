@@ -290,3 +290,12 @@
 @media(prefers-reduced-motion:reduce){
  .en5-home *,.en5-home *::before,.en5-home *::after{transition:none!important;animation:none!important}
 }
+
+/* Four equal workshop entrances after adding the dedicated Christmas Game Arcade. */
+@media(min-width:1101px){
+ .en5-extra-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .en5-extra{grid-template-columns:64px 1fr;gap:10px;padding:12px;min-height:96px}
+ .en5-extra-icon{width:63px;height:64px;font-size:35px;border-radius:14px}
+ .en5-extra-title{font-size:15px}
+ .en5-extra-desc{font-size:11px}
+}
